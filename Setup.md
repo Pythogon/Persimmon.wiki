@@ -11,9 +11,9 @@ That's it, enjoy!
 
 ---  
 
-##Updating
+## Updating
 
 Open a Git Bash by right-clicking in the Persimmon folder and clicking Git Bash Here.  
-Type `git pull`.
+Type `git pull`.  
 That's it!
 
