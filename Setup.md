@@ -8,3 +8,12 @@ Type `git clone https://github.com/Pythogon/Persimmon.git`.
 Open the Persimmon folder.
 Run Persimmon.py.  
 That's it, enjoy!  
+
+---  
+
+##Updating
+
+Open a Git Bash by right-clicking in the Persimmon folder and clicking Git Bash Here.  
+Type `git pull`.
+That's it!
+
