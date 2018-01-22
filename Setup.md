@@ -6,14 +6,12 @@ Install Git through the link above.
 Right click in your documents, click Git Bash Here.  
 Type `git clone https://github.com/Pythogon/Persimmon.git`.  
 Open the Persimmon folder.
-Run Persimmon.py.  
+Run launcher.py.  
 That's it, enjoy!  
 
 ---  
 
 ## Updating
 
-Open a Git Bash by right-clicking in the Persimmon folder and clicking Git Bash Here.  
-Type `git pull`.  
-That's it!
+The code now auto-updates on run!
 
